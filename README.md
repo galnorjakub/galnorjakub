@@ -23,12 +23,12 @@ I am a first-year cybersecurity student with profound interesting in learning ne
 
 </div>
 
-### Endpoint
+
 <div>
    
 </div>
 
-### SIEM
+
 <div>
     
 </div>
