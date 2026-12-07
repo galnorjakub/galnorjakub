@@ -2,7 +2,7 @@
 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 
-I am a first-year cybersecurity student with profound interesting in learning new skills and technologies
+I am a first-year cybersecurity student with profound interest in learning new skills and technologies
 
 ## Objective
 
